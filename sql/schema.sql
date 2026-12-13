@@ -1,5 +1,5 @@
 -- PaySmart PostgreSQL / Supabase DDL Schema
--- Run directly in Supabase SQL Editor or automatically via Flyway (V1__init_paysmart_schema.sql)
+-- Deploy directly in Supabase SQL Editor or via psql
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
